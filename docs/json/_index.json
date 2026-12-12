@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12 02:43:44 UTC",
+  "updated": "2026-12-12 03:37:38 UTC",
   "adjust": "0",
   "ok": [
     {
@@ -285,7 +285,7 @@
     {
       "key": "HKIHSCEI",
       "name": "恒生中国企业指数",
-      "source": "eastmoney",
+      "source": "yahoo",
       "count": 2940,
       "first": "2015-01-02",
       "last": "2026-12-11"
@@ -342,7 +342,7 @@
   "failed": [
     {
       "key": "HKIHSTECH",
-      "error": "\n  eastmoney: 所有镜像均失败 → push2his.eastmoney.com: 返回空数据（代码或市场可能写错） ; 43.push2his.eastmoney.com: 返回空数据（代码或市场可能写错） ; 7.push2his.eastmoney.com: 返回空数据（代码或市场可能写错） ; 63.push2his.eastmoney.com: 请求失败（重试 4 次）: Remote end closed connection without response\n  yahoo: 请求失败（重试 4 次）: HTTP Error 404: Not Found\n  tencent: 港股指数不走腾讯\n  163: 网易不支持该市场（仅沪深）"
+      "error": "\n  eastmoney: 所有镜像均失败 → 63.push2his.eastmoney.com: 请求失败（重试 4 次）: Remote end closed connection without response ; 7.push2his.eastmoney.com: 请求失败（重试 4 次）: Remote end closed connection without response ; push2his.eastmoney.com: 请求失败（重试 4 次）: Remote end closed connection without response ; 43.push2his.eastmoney.com: 请求失败（重试 4 次）: Remote end closed connection without response\n  yahoo: 请求失败（重试 4 次）: HTTP Error 404: Not Found\n  tencent: 港股指数不走腾讯\n  163: 网易不支持该市场（仅沪深）"
     }
   ]
 }
